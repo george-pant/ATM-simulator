@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    working_dir: /var/www/html
+    volumes:
+      - ./src:/var/www/html/src:ro
+      - ./bin:/var/www/html/bin:ro
+      - ./config:/var/www/html/config:ro
+    entrypoint: ["php", "bin/atm.php"]

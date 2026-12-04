@@ -1,0 +1,17 @@
+{
+  "name": "gpant/atm-simulator",
+  "description": "ATM simulator",
+  "minimum-stability": "stable",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "gpant",
+      "email": "gpad2011@hotmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
